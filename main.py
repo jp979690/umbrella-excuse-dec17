@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Revision: gate limits re-checked before submission.
 """Entry for The Funniest One-Line Excuse Your Umbrella Gave for Vanishing in the Rain."""
 import os
 
